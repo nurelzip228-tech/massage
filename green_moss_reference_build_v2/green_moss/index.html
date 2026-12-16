@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171b20">
+  <title>Green Moss — массажная студия</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Верхняя ярко-зелёная полоса навигации как в референсе -->
+  <div class="top-nav">
+    <button class="mobile-menu" aria-label="Открыть меню">☰</button>
+    <nav class="top-links">
+      <a href="#home">Главная</a><a href="#about">О студии</a><a href="#services">Услуги</a>
+      <a href="#prices">Прайс-лист</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
+      <a href="#booking">Запись онлайн</a>
+    </nav>
+  </div>
+
+  <!-- Тёмная шапка с логотипом по центру -->
+  <header class="masthead">
+    <div class="address"><span>⌖</span><div>Бишкек, Кыргызстан<small>Адрес студии уточняется</small></div></div>
+    <a class="brand" href="#home"><span class="brand-symbol">G</span><span class="brand-name">GREEN MOSS<small>МАССАЖНАЯ СТУДИЯ</small></span></a>
+    <div class="contacts-head"><a href="tel:+996700123456">+7 000 123 45 67</a><small>Звоните или пишите нам</small><div class="socials"><a href="https://wa.me/996700000000" aria-label="WhatsApp">◉</a><a href="#" aria-label="Telegram">➤</a></div></div>
+  </header>
+
+  <main id="home">
+    <!-- Широкий баннер с центральным заголовком -->
+    <section class="hero">
+      <img class="hero-bg" src="https://images.unsplash.com/photo-1540555700478-4be289fbeceed?auto=format&fit=crop&w=2000&q=90" alt="Атмосфера спа и отдыха">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-kicker">GREEN MOSS · BODY & SPA</p>
+        <h1>Все виды массажа</h1>
+        <p>Подарите себе время для отдыха и заботы о теле.<br>Спокойная атмосфера и внимательный подход к каждому гостю.</p>
+        <a class="green-btn" href="#booking">Записаться онлайн <span>↗</span></a>
+      </div>
+      <div class="hero-counter">01 <i></i> 04</div>
+    </section>
+
+    <section class="intro" id="about">
+      <p class="section-kicker">GREEN MOSS MASSAGE STUDIO</p>
+      <h2>Позвольте позаботиться о вас<span>...</span></h2>
+      <p>Переключитесь с повседневной суеты на время для себя. Мы поможем выбрать подходящий формат массажа, заранее обсудим ваши пожелания и сделаем всё, чтобы посещение было комфортным.</p>
+    </section>
+
+    <!-- Чередующиеся горизонтальные пары текста и фотографии — как на прототипе -->
+    <section class="service-list" id="services">
+      <article class="service-row">
+        <div class="service-copy"><span class="number">01 / CLASSIC</span><h3>Классический</h3><p>Классический массаж с подбором комфортной интенсивности. Перед началом мастер уточнит ваши пожелания и зоны внимания.</p><div class="service-bottom"><b>от 1 500 сом</b><a href="#booking" data-service="Классический массаж">Записаться <span>↗</span></a></div></div>
+        <div class="service-image"><img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1000&q=85" alt="Классический массаж"></div>
+      </article>
+      <article class="service-row reverse">
+        <div class="service-image"><img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1000&q=85" alt="Оздоровительный массаж"></div>
+        <div class="service-copy"><span class="number">02 / WELLNESS</span><h3>Оздоровительный</h3><p>Индивидуальный сеанс с учётом ваших пожеланий. Мастер заранее обсудит комфортный формат и возможные ограничения.</p><div class="service-bottom"><b>от 1 800 сом</b><a href="#booking" data-service="Оздоровительный массаж">Записаться <span>↗</span></a></div></div>
+      </article>
+      <article class="service-row">
+        <div class="service-copy"><span class="number">03 / SPA RITUAL</span><h3>SPA массаж</h3><p>Неспешный ритуал отдыха в спокойной обстановке. Мягкий свет, приятная атмосфера и время, посвящённое себе.</p><div class="service-bottom"><b>от 2 000 сом</b><a href="#booking" data-service="SPA массаж">Записаться <span>↗</span></a></div></div>
+        <div class="service-image"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1000&q=85" alt="SPA массаж"></div>
+      </article>
+    </section>
+
+    <section class="price-section" id="prices">
+      <div><p class="section-kicker">ПРАЙС-ЛИСТ</p><h2>Выберите свой<br><span>сеанс</span></h2><p class="price-note">Стоимость демонстрационная. Актуальную цену уточняйте у администратора.</p></div>
+      <div class="price-table">
+        <div><span>Классический · 60 минут</span><b>1 500 сом</b></div>
+        <div><span>Оздоровительный · 60 минут</span><b>1 800 сом</b></div>
+        <div><span>SPA массаж · 90 минут</span><b>2 000 сом</b></div>
+        <div><span>Массаж лица · 30 минут</span><b>900 сом</b></div>
+      </div>
+    </section>
+
+    <section class="booking" id="booking">
+      <div class="booking-copy"><p class="section-kicker">ОНЛАЙН-ЗАПИСЬ</p><h2>Время для<br><span>себя.</span></h2><p>Заполните форму. WhatsApp откроется с готовым сообщением, а администратор подтвердит выбранное время.</p><div class="working-hours">ГРАФИК РАБОТЫ <b>10:00 — 20:00</b><br>БИШКЕК <b>КЫРГЫЗСТАН</b></div></div>
+      <form id="bookingForm">
+        <div class="form-title">ЗАПИСЬ НА СЕАНС <small>GREEN MOSS</small></div>
+        <label>Ваше имя<input name="name" required placeholder="Как к вам обращаться?"></label>
+        <label>Номер телефона<input name="phone" type="tel" required placeholder="+996 ..."></label>
+        <label>Вид массажа<select name="service" id="service" required><option value="">Выберите услугу</option><option>Классический массаж</option><option>Оздоровительный массаж</option><option>SPA массаж</option><option>Массаж лица</option></select></label>
+        <div class="form-grid"><label>Дата<input type="date" name="date" id="date" required></label><label>Время<select name="time" required><option value="">Выбрать</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option></select></label></div>
+        <button type="submit">ОТПРАВИТЬ ЗАЯВКУ <span>↗</span></button><p class="form-hint" id="formHint">Запись считается подтверждённой только после ответа администратора.</p>
+      </form>
+    </section>
+    <section class="reviews" id="reviews"><p class="section-kicker">ВАЖНО КАЖДОЕ ВПЕЧАТЛЕНИЕ</p><h2>Отдых начинается <span>с заботы.</span></h2><p>Здесь можно разместить реальные отзывы клиентов, когда они появятся.</p></section>
+  </main>
+
+  <footer id="contacts"><a class="brand footer-brand" href="#home"><span class="brand-symbol">G</span><span class="brand-name">GREEN MOSS<small>МАССАЖНАЯ СТУДИЯ</small></span></a><p>Пространство отдыха и заботы о себе.<br>Бишкек, Кыргызстан · адрес уточняется</p><div class="footer-links"><a href="https://wa.me/996700000000">WHATSAPP ↗</a><a href="#">INSTAGRAM ↗</a></div><small class="copyright">© 2026 GREEN MOSS MASSAGE STUDIO</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
